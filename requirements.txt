@@ -1,0 +1,11 @@
+# Plant-mSyn Pipeline Dependencies
+# Python 3.10+ required
+#
+# External dependencies (install separately):
+#   LAST aligner (required by jcvi):
+#     - Ubuntu/Debian: sudo apt-get install last-align
+#     - Conda: conda install -c bioconda last
+
+pandas>=2.0
+jcvi>=1.5.8
+biopython>=1.80

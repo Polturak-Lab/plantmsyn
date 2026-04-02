@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Genome data files
+*.pep
+*.bed
+*.gff3
+*.gff
+*.fasta
+*.fa
+*.last
+*.anchors
+*.lifted.anchors
+
+# Nextflow
+nextflow/work/
+.nextflow/
+.nextflow.log*
+nextflow/reports/
+
+# Output directories
+Mcscan_results/
+Microsynteny_plots/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.*
